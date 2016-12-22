@@ -18,5 +18,5 @@ STL
 　　* [[array|]]  
 　　* [[stack|]]  
 　　* [[queue|]]  
-　　* [[hash_multimap|]] 
-　　数据结构的对比  
+　　* [[hash_multimap|]]  
+　　[[数据结构的对比|数据结构的对比]]  
