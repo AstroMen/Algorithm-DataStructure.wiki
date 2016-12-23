@@ -22,4 +22,4 @@ STL
 　　[[数据结构的对比|数据结构的对比]]  
 
 Suggestion  
-　　* [[一些找工作的建议|一些找工作的建议]]  
+　　* [[Suggestion for job|Suggestion for job]]  
