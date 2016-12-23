@@ -1,6 +1,6 @@
 ### 一些对找工作有用的网站
 
-[LeetCode](http://oj.leetcode.com/) 基础数据结构、面试题，[我的solution](https://github.com/ghostrong/leetcode)
+[LeetCode](http://oj.leetcode.com/) 基础数据结构、面试题
 
 [GeeksForGeeks](http://www.geeksforgeeks.org/) 基础、高级数据结构，覆盖面很广
 
@@ -39,4 +39,4 @@
 
 [分享一些书](http://pan.baidu.com/share/link?shareid=2002457576&uk=2568157534) 包括 Cracking-the-coding-interview, elements-of-programming-interviews, Thinking-in-C++, effective-C++, 设计模式， 编程珠玑，编程之美，等等。
 
-欢迎补充！
+From：[ghostrong](https://github.com/ghostrong/leetcode/blob/master/useful_links.md#%E4%B8%80%E4%BA%9B%E5%AF%B9%E6%89%BE%E5%B7%A5%E4%BD%9C%E6%9C%89%E7%94%A8%E7%9A%84%E7%BD%91%E7%AB%99)
