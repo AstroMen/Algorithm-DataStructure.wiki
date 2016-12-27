@@ -4,7 +4,7 @@ STL
 　　* [[string|string]]  
 　　* [[deque|deque]]  
 　　* [[list|list]]  
-　　标准STL关联容器  
+　　标准STL Associative Container  
 　　* [[set|set]]  
 　　* [[multiset|multiset]]  
 　　* [[map|map]]  
@@ -14,6 +14,8 @@ STL
 　　* [[hash_multiset|]]  
 　　* [[hash_map|]]  
 　　* [[hash_multimap|]]  
+　　* [[unordered_set|]]  
+　　* [[unordered_multiset|unordered_multiset]]  
 　　标准非STL容器  
 　　* [[array|]]  
 　　* [[stack|]]  
