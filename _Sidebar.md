@@ -15,7 +15,8 @@ STL
 　　* [[hash_map|]]  
 　　* [[hash_multimap|]]  
 　　* [[unordered_set|]]  
-　　* [[unordered_multiset|unordered_multiset]]  
+　　* [[unordered_multiset|]]  
+　　* [[unordered_map|unordered_map]]  
 　　标准非STL容器  
 　　* [[array|]]  
 　　* [[stack|]]  
