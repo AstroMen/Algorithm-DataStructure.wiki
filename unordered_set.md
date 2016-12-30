@@ -1,6 +1,6 @@
 
-**Construct**  
-`int main ()  
+## **Construct**  
+` int main ()  
 {  
     std::unordered_set<std::string> first;                                // empty  
     std::unordered_set<std::string> second ( {"red","green","blue"} );    // init list  
@@ -14,13 +14,14 @@
     std::cout << std::endl;  
   
     return 0;  
-}`
+} `  
+Possible output:  
+sixth contains: pink yellow red green orange blue  
 
 ## **Capacity**  
 
 **empty,size,max_size**  
-` 
-int main ()  
+` int main ()  
 {  
     std::unordered_set<std::string> myset;  
     std::cout << "0. size: " << myset.size() << std::endl;  
@@ -35,7 +36,7 @@ int main ()
     std::cout << "3. size: " << myset.size() << std::endl;  
   
     return 0;  
-}`
+} `
 
 Output:  
 0. size: 0  
