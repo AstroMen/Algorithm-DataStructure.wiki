@@ -29,6 +29,8 @@ STL
   
 常见面试题  
 　　[[TopK|TopK]]  
+　　[[5亿个int找中位数|5亿个int找中位数]]  
+　　[[多线程-生产者消费者模式|多线程-生产者消费者模式]]  
   
 Suggestion  
 　　* [[Suggestion for job|Suggestion for job]]  
