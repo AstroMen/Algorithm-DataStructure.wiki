@@ -1,4 +1,7 @@
 
+`unordered_set<int> m(nums1.begin(), nums1.end());`  
+  
+
 ## **Construct**  
 ` int main ()  
 {  
